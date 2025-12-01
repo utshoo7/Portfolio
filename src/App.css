@@ -1,0 +1,7 @@
+
+.favorite-button {
+  transition: all 0.3s ease;
+}
+.favorite-button:hover {
+  transform: scale(1.1);
+}
